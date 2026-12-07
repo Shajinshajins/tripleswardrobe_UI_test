@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-gold-200 text-ink;
+  }
+}
+
+@layer utilities {
+  .tracking-widest-xl {
+    letter-spacing: 0.3em;
+  }
+}
